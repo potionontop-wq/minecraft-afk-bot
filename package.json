@@ -1,0 +1,12 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "2.0.0",
+  "description": "Multi-account Minecraft AFK bot for potionmc.xyz",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.23.0"
+  }
+}
